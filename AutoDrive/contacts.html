@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AutoDrive - Контакты</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <input type="checkbox" id="burger" class="burger-checkbox">
+
+    <header class="header">
+        <div class="header-left">
+            <img src="img/logo.png" alt="AutoDrive" class="header-logo">
+            <div class="brand">AutoDrive</div>
+        </div>
+        <div class="header-current-date" id="current-date"></div>
+        <label for="burger" class="burger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="credit.html">Кредит</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html" class="active">Контакты</a>
+    </nav>
+
+    <main>
+        <h1 class="page-title">Контакты <span>AutoDrive</span></h1>
+        <div class="contacts-grid">
+
+            <section class="card contacts-info">
+                <h2 class="contacts-subtitle">Как нас найти</h2>
+
+                <div class="contact-item">
+                    <div class="contact-label">Адрес</div>
+                    <div class="contact-value">г. Пермь, ул. Революции, д. 45</div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-label">Телефоны</div>
+                    <div class="contact-value">+7 (342) 200-00-01<br>+7 (912) 888-88-88</div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-label">Email</div>
+                    <div class="contact-value">info@autodrive.ru</div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-label">График работы</div>
+                    <div class="contact-value">Пн-Пт: 9:00–20:00<br>Сб: 10:00–18:00<br>Вс: 10:00–17:00</div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-label">Отдел продаж</div>
+                    <div class="contact-value">+7 (342) 200-00-02</div>
+                </div>
+
+                <div class="contact-item">
+                    <div class="contact-label">Сервисный центр</div>
+                    <div class="contact-value">+7 (342) 200-00-03</div>
+                </div>
+            </section>
+
+            <section class="card contacts-map">
+                <h2 class="contacts-subtitle">Мы на карте</h2>
+                <iframe src="https://yandex.ru/map-widget/v1/?um=constructor%3Ae1347b9edadf22ce634386e85bdf0c7e13d5dad77ea1caa4262f087a27b79024&amp;source=constructor" allowfullscreen></iframe>
+            </section>
+
+            <section class="card contacts-geo">
+                <h2 class="contacts-subtitle">Ваше местоположение</h2>
+                <button class="geo-btn" id="geo-btn">Определить моё местоположение</button>
+                <div class="geo-result" id="geo-result">Нажмите на кнопку, чтобы определить ваши координаты.</div>
+            </section>
+
+        </div>
+    </main>
+
+    <footer class="footer">
+        <a href="#" aria-label="AutoDrive во ВКонтакте">
+            <img src="img/VK-com.png" alt="ВКонтакте">
+        </a>
+        <a href="#" aria-label="AutoDrive в WhatsApp">
+            <img src="img/WhatsApp.png" alt="WhatsApp">
+        </a>
+        <a href="#" aria-label="AutoDrive в Telegram">
+            <img src="img/Telegram.png" alt="Telegram">
+        </a>
+        <div class="footer-copy">&copy; 2026 AutoDrive. Все права защищены.</div>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

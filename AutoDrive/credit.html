@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AutoDrive - Кредитный калькулятор</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <input type="checkbox" id="burger" class="burger-checkbox">
+
+    <header class="header">
+        <div class="header-left">
+            <img src="img/logo.png" alt="AutoDrive" class="header-logo">
+            <div class="brand">AutoDrive</div>
+        </div>
+        <div class="header-current-date" id="current-date"></div>
+        <label for="burger" class="burger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="credit.html" class="active">Кредит</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <main>
+        <h1 class="page-title">Кредитный калькулятор <span>AutoDrive</span></h1>
+
+        <section class="credit-form-card">
+            <form id="credit-form" class="form-grid">
+
+                <div class="form-group">
+                    <label for="last-name">Фамилия *</label>
+                    <input type="text" id="last-name" required placeholder="Иванов">
+                </div>
+
+                <div class="form-group">
+                    <label for="first-name">Имя *</label>
+                    <input type="text" id="first-name" required placeholder="Иван">
+                </div>
+
+                <div class="form-group">
+                    <label for="middle-name">Отчество *</label>
+                    <input type="text" id="middle-name" required placeholder="Иванович">
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Телефон *</label>
+                    <input type="tel" id="phone" required placeholder="+7 (___) ___-__-__">
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email *</label>
+                    <input type="email" id="email" required placeholder="ivanov@example.com">
+                </div>
+
+                <div class="form-group">
+                    <label for="passport-series">Серия паспорта *</label>
+                    <input type="text" id="passport-series" required placeholder="1234" maxlength="4">
+                </div>
+
+                <div class="form-group">
+                    <label for="passport-number">Номер паспорта *</label>
+                    <input type="text" id="passport-number" required placeholder="567890" maxlength="6">
+                </div>
+
+                <div class="form-group full-width">
+                    <label for="passport-issued">Кем выдан паспорт *</label>
+                    <input type="text" id="passport-issued" required placeholder="Отделом УФМС России по Пермскому краю">
+                </div>
+
+                <div class="form-group">
+                    <label for="passport-date">Дата выдачи *</label>
+                    <input type="date" id="passport-date" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="credit-amount">Сумма кредита (₽) *</label>
+                    <input type="number" id="credit-amount" required min="100000" max="10000000" step="10000" value="1500000">
+                </div>
+
+                <div class="form-group">
+                    <label for="down-payment">Первоначальный взнос (₽)</label>
+                    <input type="number" id="down-payment" min="0" max="10000000" step="5000" value="300000">
+                </div>
+
+                <div class="form-group">
+                    <label for="credit-term">Срок кредита (мес.) *</label>
+                    <select id="credit-term" required>
+                        <option value="12">12 месяцев</option>
+                        <option value="24">24 месяца</option>
+                        <option value="36" selected>36 месяцев</option>
+                        <option value="48">48 месяцев</option>
+                        <option value="60">60 месяцев</option>
+                        <option value="84">84 месяца</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="credit-purpose">Цель кредита *</label>
+                    <select id="credit-purpose" required>
+                        <option value="">Выберите цель</option>
+                        <option value="Новый автомобиль">Новый автомобиль</option>
+                        <option value="Автомобиль с пробегом">Автомобиль с пробегом</option>
+                        <option value="Рефинансирование">Рефинансирование</option>
+                        <option value="Trade-In">Trade-In</option>
+                    </select>
+                </div>
+
+                <div class="form-group checkbox full-width">
+                    <input type="checkbox" id="agree" required>
+                    <label for="agree">Я согласен на обработку персональных данных</label>
+                </div>
+
+                <button type="submit" class="form-submit">Рассчитать кредит</button>
+            </form>
+
+            <div class="credit-result" id="credit-result">
+                <h3>Результат расчёта</h3>
+                <table>
+                    <tr><td>Сумма кредита</td><td id="res-loan-amount">0 руб.</td></tr>
+                    <tr><td>Ежемесячный платёж</td><td id="res-monthly">0 руб.</td></tr>
+                    <tr><td>Срок кредита</td><td id="res-term">0 мес.</td></tr>
+                    <tr><td>Процентная ставка</td><td id="res-rate">0%</td></tr>
+                    <tr><td>Общая сумма выплат</td><td id="res-total">0 руб.</td></tr>
+                    <tr class="total-cost"><td>Переплата</td><td id="res-overpayment">0 руб.</td></tr>
+                </table>
+            </div>
+
+            <div class="credit-history">
+                <h4>История расчётов</h4>
+                <div id="credit-history-list">
+                    <div class="credit-history-item">История пуста</div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#" aria-label="AutoDrive во ВКонтакте">
+            <img src="img/VK-com.png" alt="ВКонтакте">
+        </a>
+        <a href="#" aria-label="AutoDrive в WhatsApp">
+            <img src="img/WhatsApp.png" alt="WhatsApp">
+        </a>
+        <a href="#" aria-label="AutoDrive в Telegram">
+            <img src="img/Telegram.png" alt="Telegram">
+        </a>
+        <div class="footer-copy">&copy; 2026 AutoDrive. Все права защищены.</div>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

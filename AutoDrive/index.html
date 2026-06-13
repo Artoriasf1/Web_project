@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AutoDrive - Главная</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <input type="checkbox" id="burger" class="burger-checkbox">
+
+    <header class="header">
+        <div class="header-left">
+            <img src="img/logo.png" alt="AutoDrive" class="header-logo">
+            <div class="brand">AutoDrive</div>
+        </div>
+        <div class="header-current-date" id="current-date"></div>
+        <label for="burger" class="burger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html" class="active">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="credit.html">Кредит</a>
+        <a href="reviews.html">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <main class="home-grid">
+
+        <!-- Слайдер -->
+        <section class="hero-slider">
+            <div class="slide active">
+                <img src="img/slide-1.jpg" alt="Автомобиль">
+                <div class="slide-content">
+                    <h2>AutoDrive — ваш путь к идеальному авто</h2>
+                    <p>Большой выбор новых и автомобилей с пробегом. Гарантия качества и лучшие цены на рынке.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/slide-2.jpg" alt="Автомобиль">
+                <div class="slide-content">
+                    <h2>Кредит под 0.01%*</h2>
+                    <p>Специальное предложение на все автомобили 2026 года. Рассчитайте ежемесячный платёж онлайн.</p>
+                </div>
+            </div>
+            <div class="slide">
+                <img src="img/slide-3.jpg" alt="Автомобиль">
+                <div class="slide-content">
+                    <h2>Trade-In по лучшей цене</h2>
+                    <p>Обменяйте ваш старый автомобиль на новый с доплатой. Оценка за 15 минут.</p>
+                </div>
+            </div>
+            <button class="slider-btn slider-prev" id="slider-prev">&#10094;</button>
+            <button class="slider-btn slider-next" id="slider-next">&#10095;</button>
+            <div class="slider-dots">
+                <button class="slider-dot active"></button>
+                <button class="slider-dot"></button>
+                <button class="slider-dot"></button>
+            </div>
+        </section>
+
+        <!-- Новости -->
+        <section class="news-section">
+            <h1 class="page-title">Новости автосалона</h1>
+            <div class="news-grid">
+
+                <article class="card news-card">
+                    <img src="img/news-solaris.jpg" alt="Новинка">
+                    <div class="news-content">
+                        <div class="news-date">20 мая 2026</div>
+                        <h2 class="news-title">Новое поступление Hyundai Solaris 2026</h2>
+                        <p class="news-text">В автосалон поступила новая партия Hyundai Solaris 2026 модельного года. Улучшенный дизайн и расширенная комплектация.</p>
+                        <div class="news-full">Hyundai Solaris 2026 модельного года получил обновлённый дизайн передней части, новые колёсные диски и улучшенную шумоизоляцию. В базовую комплектацию теперь входят: подогрев передних сидений, мультимедийная система с 8-дюймовым экраном, система стабилизации и шесть подушек безопасности. Доступны бензиновые двигатели объёмом 1.4 л (100 л.с.) и 1.6 л (123 л.с.) в паре с 6-ступенчатой механикой или автоматом. Цена от 1 599 000 рублей. Все автомобили уже доступны для тест-драйва в нашем салоне.</div>
+                    </div>
+                </article>
+
+                <article class="card news-card">
+                    <img src="img/news-kia.jpg" alt="Акция">
+                    <div class="news-content">
+                        <div class="news-date">15 мая 2026</div>
+                        <h2 class="news-title">Летняя акция на автомобили Kia</h2>
+                        <p class="news-text">Специальные цены на весь модельный ряд Kia. Скидка до 200 000 рублей на Kia K5 и Sportage.</p>
+                        <div class="news-full">Только этим летом у нас действуют уникальные предложения на автомобили Kia. Kia K5 — скидка 200 000 рублей при покупке в кредит. Kia Sportage — специальная цена 3 299 000 рублей. Kia Seltos — подарок полного бака и ковриков в салон. Kia Rio — ставка по кредиту от 0.1% при первоначальном взносе от 50%. Акция действует до 31 августа 2026 года. Успейте воспользоваться выгодным предложением!</div>
+                    </div>
+                </article>
+
+                <article class="card news-card">
+                    <img src="img/news-service.jpg" alt="Сервис">
+                    <div class="news-content">
+                        <div class="news-date">10 мая 2026</div>
+                        <h2 class="news-title">Открытие нового сервисного центра</h2>
+                        <p class="news-text">Запустили собственный сервисный центр на 8 постов. Диагностика и ремонт любых марок автомобилей.</p>
+                        <div class="news-full">Мы рады сообщить об открытии собственного сервисного центра площадью 500 кв.м. В центре оборудовано 8 рабочих постов с современным диагностическим оборудованием. Мы выполняем: компьютерную диагностику, плановое ТО, ремонт двигателя и трансмиссии, шиномонтаж, регулировку развала-схождения, ремонт кондиционеров. Для клиентов, купивших автомобиль в нашем салоне — скидка 15% на первое обслуживание. Сервисный центр работает ежедневно с 9:00 до 21:00.</div>
+                    </div>
+                </article>
+
+                <article class="card news-card">
+                    <img src="img/news-zeekr.jpg" alt="Электромобили">
+                    <div class="news-content">
+                        <div class="news-date">5 мая 2026</div>
+                        <h2 class="news-title">Старт продаж электромобилей Zeekr</h2>
+                        <p class="news-text">В нашем салоне теперь представлены электромобили Zeekr. Запас хода до 700 км, зарядка до 80% за 30 минут.</p>
+                        <div class="news-full">Премьерный бренд Zeekr официально представлен в нашем автосалоне. В шоу-руме доступны модели: Zeekr 001 — электрический лифтбек с запасом хода 700 км, Zeekr X — компактный городской кроссовер, Zeekr 009 — премиальный минивэн. Все автомобили оснащены современными системами активной безопасности, автопилотом 2-го уровня и панорамной крышей. Для владельцев электромобилей — бесплатная зарядка на нашей станции в течение первого года.</div>
+                    </div>
+                </article>
+
+                <article class="card news-card">
+                    <img src="img/news-tradein.jpg" alt="Trade-In">
+                    <div class="news-content">
+                        <div class="news-date">25 апреля 2026</div>
+                        <h2 class="news-title">Улучшенные условия Trade-In</h2>
+                        <p class="news-text">Оценка вашего автомобиля за 15 минут. Дополнительная скидка 30 000 рублей при сдаче авто в зачёт.</p>
+                        <div class="news-full">Обновили условия программы Trade-In. Теперь при оценке вашего автомобиля мы учитываем его реальную рыночную стоимость на 10% выше средней по рынку. Дополнительный бонус — скидка 30 000 рублей на покупку нового автомобиля. Программа распространяется на автомобили любых марок и годов выпуска. Оценка проводится бесплатно за 15 минут. Для оформления необходим паспорт и ПТС. Предложение действует до конца 2026 года.</div>
+                    </div>
+                </article>
+
+                <article class="card news-card">
+                    <img src="img/news-chery.jpg" alt="Chery">
+                    <div class="news-content">
+                        <div class="news-date">15 апреля 2026</div>
+                        <h2 class="news-title">Chery Tiggo 7 Pro Max — новинка месяца</h2>
+                        <p class="news-text">Обновлённый кроссовер Chery Tiggo 7 Pro Max с новым турбомотором 1.6 TGDI уже в продаже.</p>
+                        <div class="news-full">Chery Tiggo 7 Pro Max — это обновлённая версия популярного кроссовера. Автомобиль оснащён новым турбированным двигателем 1.6 TGDI мощностью 150 л.с. и 7-ступенчатым роботом с двойным сцеплением. В салоне — два 12.3-дюймовых дисплея, панорамная крыша, вентиляция передних сидений и система кругового обзора 360. Доступен в переднеприводной и полноприводной версиях. Цена от 2 999 000 рублей. В подарок — зимний пакет и коврики.</div>
+                    </div>
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <a href="#" aria-label="AutoDrive во ВКонтакте">
+            <img src="img/VK-com.png" alt="ВКонтакте">
+        </a>
+        <a href="#" aria-label="AutoDrive в WhatsApp">
+            <img src="img/WhatsApp.png" alt="WhatsApp">
+        </a>
+        <a href="#" aria-label="AutoDrive в Telegram">
+            <img src="img/Telegram.png" alt="Telegram">
+        </a>
+        <div class="footer-copy">&copy; 2026 AutoDrive. Все права защищены.</div>
+    </footer>
+
+</div>
+
+<!-- Модальное окно -->
+<div class="modal-overlay" id="news-modal">
+    <div class="modal">
+        <button class="modal-close" id="modal-close">&times;</button>
+        <img id="modal-img" src="" alt="">
+        <div class="modal-date" id="modal-date"></div>
+        <h2 id="modal-title"></h2>
+        <div class="modal-body" id="modal-text"></div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

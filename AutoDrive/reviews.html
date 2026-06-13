@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>AutoDrive - Отзывы</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <input type="checkbox" id="burger" class="burger-checkbox">
+
+    <header class="header">
+        <div class="header-left">
+            <img src="img/logo.png" alt="AutoDrive" class="header-logo">
+            <div class="brand">AutoDrive</div>
+        </div>
+        <div class="header-current-date" id="current-date"></div>
+        <label for="burger" class="burger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </label>
+    </header>
+
+    <nav class="navbar">
+        <a href="index.html">Главная</a>
+        <a href="catalog.html">Каталог</a>
+        <a href="credit.html">Кредит</a>
+        <a href="reviews.html" class="active">Отзывы</a>
+        <a href="contacts.html">Контакты</a>
+    </nav>
+
+    <main>
+        <h1 class="page-title">Отзывы наших <span>клиентов</span></h1>
+
+        <section class="card">
+            <div class="reviews-table-wrapper">
+                <table class="reviews-table">
+                    <thead>
+                        <tr>
+                            <th>№</th>
+                            <th>Клиент</th>
+                            <th>Дата</th>
+                            <th>Модель авто</th>
+                            <th>Оценка</th>
+                            <th>Отзыв</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Алексей К.</td>
+                            <td>15.05.2026</td>
+                            <td>Hyundai Solaris</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Отличный автомобиль! Быстро оформили, менеджер всё подробно рассказал. Рекомендую салон.</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Екатерина М.</td>
+                            <td>12.05.2026</td>
+                            <td>Kia K5</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Машина супер! Салон понравился, но пришлось подождать оформления документов.</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Дмитрий В.</td>
+                            <td>08.05.2026</td>
+                            <td>Chery Tiggo 7 Pro Max</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Покупкой доволен. Отдельное спасибо за тест-драйв — дали прокатиться по всему городу!</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Ольга С.</td>
+                            <td>05.05.2026</td>
+                            <td>Kia Sportage</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Взяла Sportage в кредит. Условия отличные, ставка низкая. Спасибо консультанту Елене!</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Иван П.</td>
+                            <td>30.04.2026</td>
+                            <td>Kia Rio</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Хорошее соотношение цены и качества. Единственный минус — долгая мойка перед выдачей.</td>
+                        </tr>
+                        <tr>
+                            <td>6</td>
+                            <td>Светлана Д.</td>
+                            <td>28.04.2026</td>
+                            <td>Zeekr 001</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Электромобиль — сказка! Салон помог с установкой зарядной станции. Очень довольна.</td>
+                        </tr>
+                        <tr>
+                            <td>7</td>
+                            <td>Максим Г.</td>
+                            <td>25.04.2026</td>
+                            <td>Hyundai Tucson</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Машина отличная, но сдал свой по Trade-In — могли бы оценить подороже.</td>
+                        </tr>
+                        <tr>
+                            <td>8</td>
+                            <td>Анна Ф.</td>
+                            <td>22.04.2026</td>
+                            <td>Chery Tiggo 4 Pro</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Первый автомобиль, менеджер всё подробно объяснил. Огромный плюс — расширенная гарантия!</td>
+                        </tr>
+                        <tr>
+                            <td>9</td>
+                            <td>Сергей Л.</td>
+                            <td>20.04.2026</td>
+                            <td>Kia Seltos</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Нормальный салон, цены средние по рынку. Обслуживание на высоте.</td>
+                        </tr>
+                        <tr>
+                            <td>10</td>
+                            <td>Татьяна Н.</td>
+                            <td>18.04.2026</td>
+                            <td>Hyundai Santa Fe</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Santa Fe — мечта! Очень помогли с выбором комплектации. Буду рекомендовать друзьям.</td>
+                        </tr>
+                        <tr>
+                            <td>11</td>
+                            <td>Николай Р.</td>
+                            <td>15.04.2026</td>
+                            <td>Zeekr X</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9733;</td>
+                            <td>Приятно удивлён сервисом. Дал свой старый автомобиль в Trade-In, оценили честно.</td>
+                        </tr>
+                        <tr>
+                            <td>12</td>
+                            <td>Виктория З.</td>
+                            <td>12.04.2026</td>
+                            <td>Kia K5</td>
+                            <td class="rating">&#9733;&#9733;&#9733;&#9733;&#9734;</td>
+                            <td>Автомобиль красивый, едет отлично. Оценку снизила за задержку с ПТС на 2 дня.</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <a href="#" aria-label="AutoDrive во ВКонтакте">
+            <img src="img/VK-com.png" alt="ВКонтакте">
+        </a>
+        <a href="#" aria-label="AutoDrive в WhatsApp">
+            <img src="img/WhatsApp.png" alt="WhatsApp">
+        </a>
+        <a href="#" aria-label="AutoDrive в Telegram">
+            <img src="img/Telegram.png" alt="Telegram">
+        </a>
+        <div class="footer-copy">&copy; 2026 AutoDrive. Все права защищены.</div>
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
